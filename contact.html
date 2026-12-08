@@ -130,6 +130,14 @@
           <label for="f-hear">How did you hear about Real Sparks?</label>
           <input type="text" id="f-hear" name="entry.855529966">
         </div>
+        <div class="field">
+          <label for="f-town">What town is your business in? <span class="req">*</span></label>
+          <input type="text" id="f-town" name="entry.925732923" required autocomplete="address-level2">
+        </div>
+        <div class="field" style="display:none" aria-hidden="true">
+          <label for="f-hp">Leave this field empty</label>
+          <input type="text" id="f-hp" name="company_site_url" tabindex="-1" autocomplete="off">
+        </div>
         <p class="form-error" id="form-error">Please tick at least one box under "What do you need?"</p>
         <p class="form-note">I read every submission myself and reply by email, usually within a couple of business days.</p>
         <button type="submit" class="submit-btn">Send</button>
@@ -143,6 +151,7 @@
     <script>
       var rsSent = false;
       function rsSubmit(){
+        if (document.getElementById('f-hp').value){ return false; }
         var boxes = document.querySelectorAll('input[name="entry.748352"]:checked');
         if (!boxes.length){
           document.getElementById('form-error').style.display = 'block';

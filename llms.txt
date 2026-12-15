@@ -1,40 +1,21 @@
-# Real Sparks
+# Matthew Haber and Real Sparks
 
-> Real Sparks makes small, calm games. Fun, simple, low pressure. Just games that respect your evening. Real Sparks is the independent game studio of Matthew Haber, based in Norwell, Massachusetts. All games are free and play in a web browser.
+> Real Sparks is the independent studio of Matthew Haber in Norwell, Massachusetts. Matthew has built websites since 1999 and has run Real Sparks since 2011, helping small businesses with websites, business email, and the technology decisions that follow a purchase. He also makes small, low pressure browser games.
 
 ## Pages
 
-- [Real Sparks home](https://realsparks.net/): the studio home page
+- [Home](https://realsparks.net/): Matthew Haber, marketing technology, web design, and Real Sparks
+- [Writing](https://realsparks.net/writing.html): occasional pieces on marketing technology, websites, and what happens after the software is bought
+- [In defense of the office printer](https://realsparks.net/writing/in-defense-of-the-office-printer.html): on software renewals, account reviews, and the one question to ask before turning anything off
+- [Work](https://realsparks.net/work.html): Tiffany Hill Neighbors and Volunteer Realty email administration
 - [About](https://realsparks.net/about.html): about Matthew Haber and Real Sparks
-- [Contact](https://realsparks.net/contact.html): start a project with the intake form, or email Matthew Haber
-- [Games](https://games.realsparks.net/): every Real Sparks game, free to play in the browser
+- [Contact](https://realsparks.net/contact.html): start a project, or email Matthew Haber
+- [Games](https://games.realsparks.net/): every Real Sparks game, playable in a web browser
 
 ## Elsewhere
 
+- [Matthew Haber on LinkedIn](https://www.linkedin.com/in/matthewhaber/)
+- [Real Sparks on LinkedIn](https://www.linkedin.com/company/realsparks/)
 - [Real Sparks on itch.io](https://realsparks.itch.io)
 - [Real Sparks on YouTube](https://www.youtube.com/@Realsparksgames)
-- [Real Sparks on LinkedIn](https://www.linkedin.com/company/realsparks/)
 - [Real Sparks on Bluesky](https://bsky.app/profile/realsparksgames.bsky.social)
-
-## Matthew Haber
-
-Matthew Haber is the owner of Real Sparks, an independent studio based in Norwell, Massachusetts. He has worked in website design and marketing for 30 years, and he designs and develops the small, calm browser games published by Real Sparks.
-
-Games by Matthew Haber:
-
-- Popeka!: https://games.realsparks.net/popeka/
-- Thrink: https://games.realsparks.net/thrink/
-- Twinnow: https://games.realsparks.net/twinnow/
-- Scribble Siege: https://games.realsparks.net/scribble-siege/
-- Breadcrumb: https://games.realsparks.net/breadcrumb/
-- Xenofront: https://games.realsparks.net/xenofront/
-- Creature Park: https://games.realsparks.net/creature-park/
-
-Profiles:
-
-- itch.io: https://realsparks.itch.io
-- YouTube: https://www.youtube.com/@Realsparksgames
-- LinkedIn: https://www.linkedin.com/company/realsparks/
-- Bluesky: https://bsky.app/profile/realsparksgames.bsky.social
-- Reddit: https://www.reddit.com/user/realsparksgames/
-- GitHub: https://github.com/mphaber

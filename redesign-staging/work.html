@@ -3,27 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Work | Real Sparks (Redesign staging)</title>
+<title>Work | Matthew Haber, Real Sparks</title>
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" type="image/svg+xml" href="../favicon.svg">
-<meta name="description" content="Selected website work by Real Sparks: design and builds for small businesses and communities.">
+<link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
+<meta name="description" content="Selected work by Matthew Haber and Real Sparks: the Tiffany Hill Neighbors community site and fifteen years of email and workspace administration for Volunteer Realty.">
+<meta property="og:title" content="Work | Matthew Haber, Real Sparks">
+<meta property="og:description" content="Selected work by Matthew Haber and Real Sparks: the Tiffany Hill Neighbors community site and fifteen years of email and workspace administration for Volunteer Realty.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://realsparks.net/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://realsparks.net/work.html">
+<link rel="stylesheet" href="rs-header.css">
 <style>
   :root{
     --ink:#23272F; --slate:#3F4653; --body:#4A4F59; --muted:#5A6A7A;
-    --cream:#F2EDE3; --gold:#F6CD2D; --gold-dark:#B8930F; --line:#D9D2C0;
+    --cream:#F2EDE3; --gold:#F6CD2D; --gold-dark:#775900; --gold-visited:#6B5100; --line:#D9D2C0;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
   body{background:var(--cream);color:var(--ink);font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif}
   a{color:var(--gold-dark)}
-  /* ---------- Header band (same on every page) ---------- */
-  .site-head{background:linear-gradient(180deg,#14181F,#1B2027);padding:20px 0 22px}
-  .site-head .in{max-width:1160px;margin:0 auto;padding:0 40px;display:flex;justify-content:space-between;align-items:center}
-  .site-head .logo img{height:54px;width:auto;display:block}
-  .site-head nav{display:flex;gap:30px}
-  .site-head nav a{color:var(--cream);text-decoration:none;font-size:.95rem;letter-spacing:.04em}
-  .site-head nav a:hover{color:var(--gold)}
-  /* ---------- Content ---------- */
+  a:visited{color:var(--gold-visited)}
+  a:hover{text-decoration:underline}
+  a:focus-visible{outline:3px solid var(--gold-dark);outline-offset:2px;border-radius:2px}
+  footer{max-width:1160px;margin:48px auto 0;padding:20px 40px 34px;border-top:1px solid var(--line);
+    font-size:.85rem;color:#4A4F59;line-height:1.7}
+  .foot-copy{margin:0}
+  .foot-links{margin:0}
+  .foot-li{white-space:nowrap}
+  .foot-icons{margin-top:12px}
+  footer a{color:#4A4F59}
+  footer a:hover{color:var(--ink);text-decoration:underline}
+  .foot-icons a{opacity:.92}
+  @media (max-width:680px){
+    footer{padding:20px 22px 30px}
+  }
+
   .wrap{max-width:1060px;margin:0 auto;padding:44px 40px 0}
   h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:2.5rem;line-height:1.15;color:var(--ink);margin:0 0 8px}
   h1::after{content:"";display:block;width:72px;height:3px;background:var(--gold);border-radius:2px;margin-top:16px}
@@ -34,67 +51,74 @@
   ul{color:var(--body);line-height:1.62;margin:0 0 14px;padding-left:22px}
   li{margin-bottom:6px}
   img{max-width:100%;height:auto}
+  .kicker{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-dark);font-weight:700;margin:0 0 10px}
+  .lead-q{font-family:Georgia,"Times New Roman",serif;font-size:1.5rem;line-height:1.35;color:var(--ink);margin:6px 0 16px}
+  .meta{color:var(--muted);font-size:.95rem}
   .family{margin:22px 0 6px}
   .family img{border-radius:16px}
+  figure{margin:0}
+  figcaption{color:var(--muted);font-size:.88rem;margin-top:8px;line-height:1.5}
   .portrait{float:right;width:290px;margin:4px 0 16px 26px}
   .portrait img{border-radius:16px}
-  .hero{max-width:680px;margin:6px 0 26px}
-  .hero p{font-size:1.1rem}
-  .form-card{max-width:900px;border:1px solid var(--line);border-radius:16px;background:#FFFFFF;padding:10px}
-  .form-card iframe{width:100%;border:0}
-  .form-alt{color:var(--muted);font-size:.9rem;margin:10px 6px 4px}
-  /* ---------- Footer (same on every page) ---------- */
-  footer{max-width:1160px;margin:48px auto 0;padding:20px 40px 34px;border-top:1px solid var(--line);
-    font-size:.85rem;color:#8A96A3;line-height:1.7}
-  footer a{color:#8A96A3}
+  .shot{border:1px solid #E3DCCB;border-radius:10px}
+  .checkcard{background:#FBF9F3;border:1px solid var(--line);border-radius:14px;padding:20px 24px 8px;margin:16px 0 18px}
+  .checkcard ul{list-style:none;padding-left:0}
+  .checkcard li{padding-left:28px;position:relative;margin-bottom:10px}
+  .checkcard li::before{content:"\2610";position:absolute;left:0;color:var(--gold-dark);font-size:1.05rem;line-height:1.4}
   @media (max-width:680px){
-    .site-head .in{padding:0 22px;flex-wrap:wrap;row-gap:14px}
-    .site-head .logo img{height:44px}
-    .site-head nav{gap:18px}
     .wrap{padding:32px 22px 0}
     h1{font-size:2rem}
+    .lead-q{font-size:1.3rem}
     .portrait{float:none;width:100%;max-width:340px;margin:0 auto 16px}
-    footer{padding:20px 22px 30px}
   }
 </style>
-<link rel="canonical" href="https://realsparks.net/work.html">
-
 </head>
 <body>
-<header class="site-head"><div class="in">
-  <a class="logo" href="index.html" aria-label="Real Sparks home"><img src="logo-light.svg" alt="Real Sparks"></a>
-  <nav aria-label="Real Sparks"><a href="about.html">About</a><a href="work.html">Work</a><a href="https://games.realsparks.net/">Games</a><a href="contact.html">Contact</a></nav>
+<header class="rs-head"><div class="rs-head-in">
+  <a class="rs-logo" href="index.html" aria-label="Real Sparks home"><img src="Real-Sparks-for-Dark-Pages.svg" alt="Real Sparks"></a>
+  <nav aria-label="Real Sparks"><a href="writing.html">Writing</a><a href="work.html" class="rs-cur" aria-current="page">Work</a><a href="about.html">About</a><a href="https://games.realsparks.net/">Games</a><a class="rs-cta" href="contact.html">Start a project</a></nav>
 </div></header>
 <main class="wrap">
-<main>
-<h1>Work</h1>
-<p>Websites designed and built by Real Sparks for small businesses and communities. Every project is handled directly with Matthew, from the first sketch to launch day.</p>
-<h2>Case study: Tiffany Hill Neighbors</h2>
-<p>Community website &middot; Norwell, Massachusetts &middot; <a href="https://tiffanyhillnorwell.com/">tiffanyhillnorwell.com</a></p>
-<p><img src="../work-tiffany-hero.jpg" alt="The Tiffany Hill Neighbors homepage: a rainbow over Hillcrest Circle with the Tiffany Hill script logo" style="width:100%;height:auto;border:1px solid #E3DCCB;border-radius:10px"></p>
-<p><strong>The brief.</strong> Tiffany Hill is a 24 home condo community in Norwell. Recommendations for plumbers, cleaners, and landscapers lived in scattered emails and word of mouth, and residents had no single place to find a trusted vendor, reach the condo board, or get to the dues portal.</p>
-<p><strong>What we built.</strong> A one page resource site with a vendor directory grouped by trade, built from businesses neighbors have actually used and recommended. A photo gallery shows the neighborhood itself, and the resident section puts dues links and board contact in one place. The design is custom: a full-bleed photo of the street under a rainbow, a quiet editorial layout, and the neighborhood sign's script lettering as the logo.</p>
-<p><img src="../work-tiffany-directory.jpg" alt="The Tiffany Hill Neighbors vendor directory, with listings grouped by trade" style="width:100%;height:auto;border:1px solid #E3DCCB;border-radius:10px"></p>
-<p><strong>The details.</strong> Listings carry only public business contact details: an email and a website, with a phone number shown only when a vendor has neither. Gallery photos are screened so no child is identifiable and no license plate or house number can be read, and photo location data is stripped before publishing.</p>
-<p><strong>The result.</strong> The site launched in December 2026 on the community's own domain, with the condo board's approval. The directory opened with 20 listings across six groups and is built to grow as neighbors recommend more businesses.</p>
+<h1 class="rs-h1">Work</h1>
+<p>Websites, and the technology that keeps them useful after launch day: business email, software renewals, and the small decisions that decide whether a site still works a year from now. Every project below was handled directly with me, from the first sketch to the follow-up questions nobody else wanted to own.</p>
+
+<h2 id="tiffany-hill">Tiffany Hill Neighbors</h2>
+<p class="meta">Community website &middot; Norwell, Massachusetts &middot; <a href="https://tiffanyhillnorwell.com/">tiffanyhillnorwell.com</a></p>
+<p class="lead-q">What happens the first time someone adds a business that doesn&rsquo;t have a website?</p>
+<p>That was the real design problem. Tiffany Hill is a 24-home condo community in Norwell, and its vendor directory is built from contacts neighbors have shared: plumbers, cleaners, landscapers. Some of those businesses have a website and an email address. Some have only a phone number. A directory that assumes every entry arrives complete would start failing the day the second kind of business was added.</p>
+<p>So each listing shows the contact routes that exist and leaves out the ones that don&rsquo;t. No blank fields, no dead buttons, nothing to sort through. Search works the way neighbors talk, too: type &ldquo;plumber&rdquo; or &ldquo;milk&rdquo; and the directory narrows to the right listings, with phone numbers ready to tap. A business with a website and a business with only a phone number both look intentional, because both were designed for.</p>
+<figure>
+<img class="shot" src="work-tiffany-listings.jpg" alt="Three Tiffany Hill Home Repair listings in alphabetical order, each with a tappable phone number and a website, and one with email as well">
+<figcaption>The top of Home Repair &amp; Systems, in alphabetical order. Each listing shows the contact routes that exist: a tappable number, an email where there is one, a website. Nothing blank, nothing dead.</figcaption>
+</figure>
+<p><strong>The rest of the site.</strong> Neighbors used to trade names in emails and over the phone. Now they can look up a local service, contact the business and find the dues portal in one place, with a photo gallery of the neighborhood itself. The design is custom: a full-bleed photo of the street under a rainbow, kept short so the search is on screen when the page opens, a quiet editorial layout, and the neighborhood sign&rsquo;s script lettering as the logo.</p>
+<p><img class="shot" src="../work-tiffany-hero.jpg" alt="The Tiffany Hill Neighbors homepage: a shorter rainbow hero with the Tiffany Hill script logo, the Local services introduction, and the directory search visible on arrival" style="width:100%"></p>
+<p><strong>Privacy choices.</strong> There is no resident directory and nothing about who lives where. Listings stay simple: a name, a service, and the contact routes for that listing, nothing more. Gallery photos are screened so no child is identifiable and no license plate or house number can be read, and photo location data is stripped before publishing.</p>
+<p><strong>The result.</strong> The site launched in December 2026 on the community&rsquo;s own domain, with the condo board&rsquo;s approval. The directory opened with 20 listings across six groups, and it is built to grow as neighbors share more contacts.</p>
 <p><a href="https://tiffanyhillnorwell.com/">Visit tiffanyhillnorwell.com &rarr;</a></p>
-<h2>Case study: Volunteer Realty</h2>
-<p>Email and workspace administration &middot; Knoxville, Tennessee &middot; Ongoing since 2011</p>
-<p><img src="work-volunteer-gmail.jpg" alt="A Gmail inbox with its account card and domain setup, from Google's own Workspace product imagery" style="width:100%;height:auto;border:1px solid #E3DCCB;border-radius:10px"></p>
-<p style="font-size:.85rem;color:#667085">Product imagery from Google Workspace. The data shown is Google's own demo material, not client data.</p>
-<p><strong>The brief.</strong> Volunteer Realty is a Knoxville real estate brokerage. Email is how its agents reach clients and how the office runs day to day, and the brokerage needed someone to own that system end to end: every account, every shared address, and the steady churn of agents joining and leaving. Real Sparks has run it since 2011.</p>
-<p><strong>What we do.</strong> We administer the brokerage's entire Google Workspace, not just the mailboxes. Gmail, Drive, Docs, Calendar, Meet, and Chat all sit under one roof: accounts created when an agent starts and closed when one leaves, distribution lists and shared addresses kept current, and day-to-day questions answered by someone the staff already know. Even the office printer has its own account, so a scan at the machine lands directly in the right person's inbox instead of sitting on the glass.</p>
-<p><img src="work-volunteer-gemini.jpg" alt="Gemini assisting inside Gmail, from Google's own Workspace product imagery" style="width:100%;height:auto;border:1px solid #E3DCCB;border-radius:10px"></p>
-<p><strong>Kept current, kept secure.</strong> Two-step verification is in place across the organization, and account recovery runs through us, so a locked-out agent is one message, not a crisis. As Google releases new Workspace features, including its AI tools, we review each one, turn on what helps the brokerage, and leave off what does not, so the staff get the benefit without having to follow release notes. When the brokerage's sister brand needed a shared inbox, we set the address up, routed it to the three people who handle those messages, and tested it end to end before calling it done.</p>
-<p><img src="work-volunteer-drive.jpg" alt="Google Drive with a Confidential sensitivity label applied, from Google's own Workspace product imagery" style="width:100%;height:auto;border:1px solid #E3DCCB;border-radius:10px"></p>
-<p><strong>The details.</strong> Ahead of the December 2026 renewal, we audited the admin console against the license list seat by seat, and found accounts still active for people who had left, and working agents missing from the roster. The list was corrected before the renewal went out, so the brokerage pays for exactly the seats it uses.</p>
+
+<h2 id="volunteer-realty">Volunteer Realty</h2>
+<p class="meta">Email and workspace administration &middot; Knoxville, Tennessee &middot; Ongoing since 2011</p>
+<p>Volunteer Realty&rsquo;s website was my first Real Sparks project, back in 2011. The website led to the email, and I have run the brokerage&rsquo;s Google Workspace ever since: every account, every shared address, and the steady churn of agents joining and leaving.</p>
+<p><strong>The renewal review.</strong> The most useful work happens before a contract renews. Ahead of the December 2026 renewal, I put three lists side by side and checked them against each other:</p>
+<div class="checkcard">
+<ul>
+<li><strong>Who works here?</strong> The company roster, as the brokerage itself keeps it.</li>
+<li><strong>Who has access?</strong> Every account in the system, including shared addresses and the ones nobody logs into by hand.</li>
+<li><strong>What are we paying for?</strong> The license list on the renewal contract.</li>
+<li><strong>For any account with no person attached:</strong> what stops working tomorrow if we turn this off today?</li>
+</ul>
+</div>
+<p>The lists did not match. Some accounts belonged to people who had left. The roster was missing people who still worked there, which means a headcount alone would have given the right number and the wrong renewal. Both lists were corrected before the renewal went out, so the brokerage pays for the seats it actually uses.</p>
+<p>I wrote up the broader lesson, printer included, in <a href="writing/in-defense-of-the-office-printer.html">In defense of the office printer</a>.</p>
+<p><strong>The rest of the job.</strong> I administer the whole Workspace, not just the mailboxes: Gmail, Drive, Docs, Calendar, Meet, and Chat under one roof. Accounts are created when an agent starts and closed when one leaves, and distribution lists and shared addresses stay current. When the brokerage&rsquo;s sister brand needed a shared inbox, I set the address up, routed it to the three people who handle those messages, and tested it end to end before calling it done. Even the office printer has its own account, so a scan at the machine lands directly in the right person&rsquo;s inbox instead of sitting on the glass.</p>
+<p><strong>Kept current, kept secure.</strong> Two-step verification is in place across the organization, and account recovery runs through me, so a locked-out agent is one message, not a crisis. As Google releases new Workspace features, including its AI tools, I review each one, turn on what helps the brokerage, and leave off what does not.</p>
 <p><strong>The result.</strong> One point of contact for everything email and workspace since 2011, a roster that matches the staff list, security on by default, and new features arriving already reviewed. Nobody at the brokerage has to touch the admin console.</p>
+
 <h2>Your project here</h2>
-<p>Real Sparks takes on a small number of website projects at a time, so each one gets full attention. If your business or community needs a site that loads fast and says what you do, start with the project form.</p>
+<p>I take on a small number of website projects at a time, so each one gets full attention. If your business or community needs a site that loads fast, says what you do, and stays easy to look after, start with the project form.</p>
 <p><a href="contact.html">Start a project &rarr;</a></p>
 </main>
-<div style="border-top:1px solid #E4E1D8;padding:14px 20px;text-align:center;font-size:.9rem;font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,sans-serif"><a href="https://realsparks.net/work.html" style="color:#3F4653;font-weight:600;text-decoration:none">Sitemap</a></div>
-</main>
-<footer>Real Sparks / Created by Matthew Haber / &copy; 2026 Real Sparks. All rights reserved. · <a href="sitemap.html">Sitemap</a> · <a href="press/">Press</a> · <a href="https://realsparks.itch.io" target="_blank" rel="noopener" aria-label="Real Sparks on itch.io" style="text-decoration:none;white-space:nowrap"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#FA5C5C"/><rect x="3.6" y="8.6" width="15.9" height="6.5" rx="3.1" fill="#ffffff"/><rect x="6.3" y="10.1" width="1.5" height="3.6" fill="#FA5C5C"/><rect x="5.2" y="11.1" width="3.8" height="1.5" fill="#FA5C5C"/><circle cx="15.6" cy="10.8" r="0.95" fill="#FA5C5C"/><circle cx="17.3" cy="12.7" r="0.95" fill="#FA5C5C"/></svg></a><a href="https://www.youtube.com/@Realsparksgames" target="_blank" rel="noopener" aria-label="Real Sparks on YouTube" style="text-decoration:none;white-space:nowrap;margin-left:8px"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#FF0000"/><path d="M10.1 8.6 L16 12 L10.1 15.4 Z" fill="#ffffff"/></svg></a><a href="https://www.linkedin.com/company/realsparks/" target="_blank" rel="noopener" aria-label="Real Sparks on LinkedIn" style="text-decoration:none;white-space:nowrap;margin-left:8px"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#0A66C2"/><text x="12" y="16.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff" text-anchor="middle">in</text></svg></a><a href="https://bsky.app/profile/realsparksgames.bsky.social" target="_blank" rel="noopener" aria-label="Real Sparks on Bluesky" style="text-decoration:none;white-space:nowrap;margin-left:8px"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#0285FF"/><g transform="translate(4,4) scale(0.6667)"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.048 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026" fill="#ffffff"/></g></svg></a><a href="https://www.reddit.com/user/realsparksgames/" target="_blank" rel="noopener" aria-label="Real Sparks on Reddit" style="text-decoration:none;white-space:nowrap;margin-left:8px"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#FF4500"/><g transform="translate(4.5,4.5) scale(0.625)"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z" fill="#ffffff"/></g></svg></a></footer>
+<footer><div class="foot-copy">Real Sparks / Created by Matthew Haber / &copy; 2026 Real Sparks. All rights reserved.</div><div class="foot-links"><a href="sitemap.html">Sitemap</a> &middot; <a href="press/">Press</a> &middot; <a class="foot-li" href="https://www.linkedin.com/in/matthewhaber/" target="_blank" rel="noopener">Connect with Matthew on LinkedIn</a></div><div class="foot-icons"><a href="https://realsparks.itch.io" target="_blank" rel="noopener" aria-label="Real Sparks on itch.io" style="text-decoration:none;white-space:nowrap"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#FA5C5C"/><rect x="3.6" y="8.6" width="15.9" height="6.5" rx="3.1" fill="#ffffff"/><rect x="6.3" y="10.1" width="1.5" height="3.6" fill="#FA5C5C"/><rect x="5.2" y="11.1" width="3.8" height="1.5" fill="#FA5C5C"/><circle cx="15.6" cy="10.8" r="0.95" fill="#FA5C5C"/><circle cx="17.3" cy="12.7" r="0.95" fill="#FA5C5C"/></svg></a><a href="https://www.youtube.com/@Realsparksgames" target="_blank" rel="noopener" aria-label="Real Sparks on YouTube" style="text-decoration:none;white-space:nowrap;margin-left:8px"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#FF0000"/><path d="M10.1 8.6 L16 12 L10.1 15.4 Z" fill="#ffffff"/></svg></a><a href="https://www.linkedin.com/company/realsparks/" target="_blank" rel="noopener" aria-label="Real Sparks on LinkedIn" style="text-decoration:none;white-space:nowrap;margin-left:8px"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#0A66C2"/><text x="12" y="16.9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="bold" fill="#ffffff" text-anchor="middle">in</text></svg></a><a href="https://bsky.app/profile/realsparksgames.bsky.social" target="_blank" rel="noopener" aria-label="Real Sparks on Bluesky" style="text-decoration:none;white-space:nowrap;margin-left:8px"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#0285FF"/><g transform="translate(4,4) scale(0.6667)"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.048 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026" fill="#ffffff"/></g></svg></a><a href="https://www.reddit.com/user/realsparksgames/" target="_blank" rel="noopener" aria-label="Real Sparks on Reddit" style="text-decoration:none;white-space:nowrap;margin-left:8px"><svg width="18" height="18" viewBox="0 0 24 24" style="vertical-align:-3px" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="5" fill="#FF4500"/><g transform="translate(4.5,4.5) scale(0.625)"><path d="M12 0C5.373 0 0 5.373 0 12c0 3.314 1.343 6.314 3.515 8.485l-2.286 2.286C.775 23.225 1.097 24 1.738 24H12c6.627 0 12-5.373 12-12S18.627 0 12 0Zm4.388 3.199c1.104 0 1.999.895 1.999 1.999 0 1.105-.895 2-1.999 2-.946 0-1.739-.657-1.947-1.539v.002c-1.147.162-2.032 1.15-2.032 2.341v.007c1.776.067 3.4.567 4.686 1.363.473-.363 1.064-.58 1.707-.58 1.547 0 2.802 1.254 2.802 2.802 0 1.117-.655 2.081-1.601 2.531-.088 3.256-3.637 5.876-7.997 5.876-4.361 0-7.905-2.617-7.998-5.87-.954-.447-1.614-1.415-1.614-2.538 0-1.548 1.255-2.802 2.803-2.802.645 0 1.239.218 1.712.585 1.275-.79 2.881-1.291 4.64-1.365v-.01c0-1.663 1.263-3.034 2.88-3.207.188-.911.993-1.595 1.959-1.595Zm-8.085 8.376c-.784 0-1.459.78-1.506 1.797-.047 1.016.64 1.429 1.426 1.429.786 0 1.371-.369 1.418-1.385.047-1.017-.553-1.841-1.338-1.841Zm7.406 0c-.786 0-1.385.824-1.338 1.841.047 1.017.634 1.385 1.418 1.385.785 0 1.473-.413 1.426-1.429-.046-1.017-.721-1.797-1.506-1.797Zm-3.703 4.013c-.974 0-1.907.048-2.77.135-.147.015-.241.168-.183.305.483 1.154 1.622 1.964 2.953 1.964 1.33 0 2.47-.81 2.953-1.964.057-.137-.037-.29-.184-.305-.863-.087-1.795-.135-2.769-.135Z" fill="#ffffff"/></g></svg></a></div></footer>
 </body>
 </html>

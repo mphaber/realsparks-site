@@ -1,6 +1,6 @@
 # Matthew Haber and Real Sparks
 
-> Real Sparks is the independent studio of Matthew Haber in Norwell, Massachusetts. Matthew has built websites since 1999 and has run Real Sparks since 2011, helping small businesses with websites, business email, and the technology decisions that follow a purchase. He also makes small, low pressure browser games and the Wonderzoom interactive picture books.
+> Real Sparks is the independent studio of Matthew Haber in Norwell, Massachusetts. Matthew has built websites since 1999 and has run Real Sparks since 2011, helping small businesses with websites, business email, and the technology decisions that follow a purchase. He also makes small, low pressure browser games and the Wonderzoom interactive picture books. Real Sparks is Matthew Haber d/b/a Real Sparks, a sole proprietorship. Matthew is also a Principal Marketing Technologist at Zillow Group; Real Sparks is separate from that work. Contact: matthew@realsparks.net
 
 ## Pages
 
@@ -9,12 +9,14 @@
 - [In defense of the office printer](https://realsparks.net/writing/in-defense-of-the-office-printer.html): on software renewals, account reviews, and the one question to ask before turning anything off
 - [Work](https://realsparks.net/work.html): Tiffany Hill Neighbors and Volunteer Realty email administration
 - [About](https://realsparks.net/about.html): about Matthew Haber and Real Sparks
+- [Press kit](https://realsparks.net/press/): ready-to-use bios for Matthew Haber, the free browser games, the interactive picture books, and contact details
 - [Contact](https://realsparks.net/contact.html): start a project, or email Matthew Haber
 - [Books](https://realsparks.net/books.html): the Wonderzoom interactive, narrated picture books for families. Wonderzoom (40 stops) asks how big things really are, from a strand of hair to the stars; Wonderzoom Tech (33 stops) opens a phone and zooms from a silicon atom to satellites; Wonderzoom Life (35 stops) follows a museum cat from a water bear to a fungus under a forest. Free in a browser, no account
 - [Wonderzoom](https://games.realsparks.net/wonderzoom/): how many Moons fit across Earth? Guess first, then line them up and see
 - [Wonderzoom Tech](https://games.realsparks.net/wonderzoom-tech/): can you find the tiny computer inside a phone?
 - [Wonderzoom Life](https://games.realsparks.net/wonderzoom-life/): how many cats long is a T. rex? Follow the cat in the gold collar through a museum after dark
-- [Games](https://games.realsparks.net/): every Real Sparks game, playable in a web browser
+- [Games](https://games.realsparks.net/): every Real Sparks game, playable in a web browser. On games.realsparks.net the games are free, low pressure, and have no ads and no account; versions on other sites may differ. Games include Scattercrown, a Mancala game with boss battles; Popeka!, a bubble puzzle with 60 levels; Scribble Siege; Twinnow, also a daily word game on Reddit; and Breadcrumb, a daily Wikipedia puzzle with no timer
+- [Writing feed](https://realsparks.net/feed.xml): RSS feed of published essays
 
 ## Elsewhere
 

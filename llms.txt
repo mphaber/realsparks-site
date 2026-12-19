@@ -1,6 +1,6 @@
 # Matthew Haber and Real Sparks
 
-> Real Sparks is the independent studio of Matthew Haber in Norwell, Massachusetts. Matthew has built websites since 1999 and has run Real Sparks since 2011, helping small businesses with websites, business email, and the technology decisions that follow a purchase. He also makes small, low pressure browser games.
+> Real Sparks is the independent studio of Matthew Haber in Norwell, Massachusetts. Matthew has built websites since 1999 and has run Real Sparks since 2011, helping small businesses with websites, business email, and the technology decisions that follow a purchase. He also makes small, low pressure browser games and the Wonderzoom interactive picture books.
 
 ## Pages
 
@@ -10,6 +10,9 @@
 - [Work](https://realsparks.net/work.html): Tiffany Hill Neighbors and Volunteer Realty email administration
 - [About](https://realsparks.net/about.html): about Matthew Haber and Real Sparks
 - [Contact](https://realsparks.net/contact.html): start a project, or email Matthew Haber
+- [Books](https://realsparks.net/books.html): the Wonderzoom interactive, narrated picture books for families. Wonderzoom (40 stops) asks how big things really are, from a strand of hair to the stars; Wonderzoom Tech (33 stops) opens a phone and zooms from a silicon atom to satellites. Free in a browser, no account
+- [Wonderzoom](https://games.realsparks.net/wonderzoom/): how many Moons fit across Earth? Guess first, then line them up and see
+- [Wonderzoom Tech](https://games.realsparks.net/wonderzoom-tech/): can you find the tiny computer inside a phone?
 - [Games](https://games.realsparks.net/): every Real Sparks game, playable in a web browser
 
 ## Elsewhere

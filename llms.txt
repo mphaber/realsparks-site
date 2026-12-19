@@ -10,9 +10,10 @@
 - [Work](https://realsparks.net/work.html): Tiffany Hill Neighbors and Volunteer Realty email administration
 - [About](https://realsparks.net/about.html): about Matthew Haber and Real Sparks
 - [Contact](https://realsparks.net/contact.html): start a project, or email Matthew Haber
-- [Books](https://realsparks.net/books.html): the Wonderzoom interactive, narrated picture books for families. Wonderzoom (40 stops) asks how big things really are, from a strand of hair to the stars; Wonderzoom Tech (33 stops) opens a phone and zooms from a silicon atom to satellites. Free in a browser, no account
+- [Books](https://realsparks.net/books.html): the Wonderzoom interactive, narrated picture books for families. Wonderzoom (40 stops) asks how big things really are, from a strand of hair to the stars; Wonderzoom Tech (33 stops) opens a phone and zooms from a silicon atom to satellites; Wonderzoom Life (35 stops) follows a museum cat from a water bear to a fungus under a forest. Free in a browser, no account
 - [Wonderzoom](https://games.realsparks.net/wonderzoom/): how many Moons fit across Earth? Guess first, then line them up and see
 - [Wonderzoom Tech](https://games.realsparks.net/wonderzoom-tech/): can you find the tiny computer inside a phone?
+- [Wonderzoom Life](https://games.realsparks.net/wonderzoom-life/): how many cats long is a T. rex? Follow the cat in the gold collar through a museum after dark
 - [Games](https://games.realsparks.net/): every Real Sparks game, playable in a web browser
 
 ## Elsewhere

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Matthew Haber, Real Sparks</title>
+    <link>https://realsparks.net/writing.html</link>
+    <atom:link href="https://realsparks.net/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Writing by Matthew Haber on marketing technology, software renewals, websites, and what happens after the software is bought.</description>
+    <language>en-us</language>
+    <item>
+      <title>In defense of the office printer</title>
+      <link>https://realsparks.net/writing/in-defense-of-the-office-printer.html</link>
+      <guid isPermaLink="true">https://realsparks.net/writing/in-defense-of-the-office-printer.html</guid>
+      <description>One of my clients has an office printer with its own email account. On software renewals, account reviews, and the question to ask before turning anything off.</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 -0500</pubDate>
+    </item>
+  </channel>
+</rss>

@@ -187,8 +187,9 @@
   .books-feature a.more:hover{text-decoration:underline}
   .books-covers{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px;margin-top:18px}
   .books-covers a{display:block;line-height:0;border-radius:12px}
-  .books-covers img{width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:12px;display:block;background:#14181F}
-  @media (max-width:640px){.books-covers{grid-template-columns:1fr;gap:14px}}
+  .books-covers img{width:100%;height:auto;aspect-ratio:580/871;object-fit:cover;border-radius:8px;display:block;background:#14181F}
+  .books-covers{max-width:760px}
+  @media (max-width:640px){.books-covers{grid-template-columns:1fr 1fr 1fr;gap:10px}}
   .invite{border-top:1px solid var(--line);margin-top:36px;padding:30px 0 6px}
   .invite h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:1.6rem;margin:0 0 10px}
   .invite p{color:var(--muted);line-height:1.6;margin:0 0 14px;max-width:760px}
@@ -283,12 +284,12 @@
   <div class="rule"></div>
   <section class="books-feature">
     <p class="label">Books</p>
-    <h2 class="serif">Wonderzoom picture books</h2>
-    <p>How many Moons fit across Earth? What’s inside a phone? How many cats long is a T. rex? Take a guess, then read along or let the book read to you.</p>
+    <h2 class="serif">Dot to Everywhere picture books</h2>
+    <p>How many Moons fit across Earth? What’s inside a phone? How many cats long is a T. rex? Take a guess, tap Dot, then read along or let the book read to you.</p>
     <div class="books-covers">
-      <a href="https://games.realsparks.net/wonderzoom/play/" aria-label="Read Wonderzoom"><img src="books-covers/2026-12-19/wonderzoom-size.webp" width="1000" height="500" loading="lazy" alt="Earth and the Moon beside a trail of golden stars."></a>
-      <a href="https://games.realsparks.net/wonderzoom-tech/play/" aria-label="Read Wonderzoom Tech"><img src="books-covers/2026-12-19/wonderzoom-tech.webp" width="1000" height="500" loading="lazy" alt="A phone and a glowing processor connected by golden traces."></a>
-      <a href="https://games.realsparks.net/wonderzoom-life/play/" aria-label="Read Wonderzoom Life"><img src="books-covers/2026-12-19/wonderzoom-life.webp" width="1000" height="500" loading="lazy" alt="A tabby faces a dinosaur foot in a museum."></a>
+      <a href="https://games.realsparks.net/books/dot-to-everywhere/size/" aria-label="Read Dot to Everywhere · Size"><img src="books-covers/2026-12-19/dot-size.webp" width="580" height="871" loading="lazy" alt="Dot flies between Earth and the Moon, trailing a teal scarf."></a>
+      <a href="https://games.realsparks.net/books/dot-to-everywhere/tech/" aria-label="Read Dot to Everywhere · Tech"><img src="books-covers/2026-12-19/dot-tech.webp" width="580" height="871" loading="lazy" alt="Dot follows copper paths toward a computer chip."></a>
+      <a href="https://games.realsparks.net/books/dot-to-everywhere/life/" aria-label="Read Dot to Everywhere · Life"><img src="books-covers/2026-12-19/dot-life.webp" width="580" height="871" loading="lazy" alt="Dot perches on a dinosaur’s toe above an orange museum cat."></a>
     </div>
     <a class="more" href="books.html">Browse all books &rarr;</a>
   </section>

@@ -15,22 +15,22 @@
 <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" href="favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="apple-touch-icon" href="apple-touch-icon.png" sizes="180x180">
-<meta name="description" content="Every dot is a doorway. Dot to Everywhere: four interactive, narrated picture books for families, 138 stops. Line up Moons, open a phone, count cats along a T. rex, stack swimming pools to the ocean floor. Free in your browser.">
+<meta name="description" content="Every dot is a doorway. Dot to Everywhere: five interactive, narrated picture books for families, 163 stops. Line up Moons, open a phone, count cats along a T. rex, stack swimming pools to the ocean floor, park tricycles along a bus. Free in your browser.">
 <meta property="og:title" content="Dot to Everywhere | Real Sparks">
-<meta property="og:description" content="How many Moons fit across Earth? Look inside a phone, measure a T. rex in cats or count swimming pools to the ocean floor. Read these free interactive picture books together or listen along.">
+<meta property="og:description" content="How many Moons fit across Earth? Look inside a phone, measure a T. rex in cats, count swimming pools to the ocean floor or park tricycles along a bus. Read these free interactive picture books together or listen along.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Real Sparks">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://realsparks.net/books.html">
-<meta property="og:image" content="https://realsparks.net/books-share-dot-four-2026-12-19.jpg">
+<meta property="og:image" content="https://realsparks.net/books-share-dot-five-2026-12-20.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Dot to Everywhere covers for Size, Tech, Life and Deep. Dot visits the Moon, a computer chip, a museum cat and an octopus under the sea.">
+<meta property="og:image:alt" content="The covers of Size, Tech, Life, Deep and Go.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dot to Everywhere | Real Sparks">
-<meta name="twitter:description" content="How many Moons fit across Earth? Look inside a phone, measure a T. rex in cats or count swimming pools to the ocean floor. Read these free interactive picture books together or listen along.">
-<meta name="twitter:image" content="https://realsparks.net/books-share-dot-four-2026-12-19.jpg">
-<meta name="twitter:image:alt" content="Dot to Everywhere covers for Size, Tech, Life and Deep. Dot visits the Moon, a computer chip, a museum cat and an octopus under the sea.">
+<meta name="twitter:description" content="How many Moons fit across Earth? Look inside a phone, measure a T. rex in cats, count swimming pools to the ocean floor or park tricycles along a bus. Read these free interactive picture books together or listen along.">
+<meta name="twitter:image" content="https://realsparks.net/books-share-dot-five-2026-12-20.jpg">
+<meta name="twitter:image:alt" content="The covers of Size, Tech, Life, Deep and Go.">
 <link rel="canonical" href="https://realsparks.net/books.html">
 <link rel="stylesheet" href="rs-header.css">
 <style>
@@ -51,7 +51,9 @@
   main{max-width:1160px;margin:0 auto;padding:28px 40px 8px}
   .grid{display:grid;grid-template-columns:1fr;gap:24px}
   @media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
-  @media(min-width:1024px){.grid.books{grid-template-columns:1fr 1fr 1fr 1fr}}
+  /* Five books (Go, Dec 20, 2026): centered 2+2+1, then 3+2 */
+  @media(min-width:720px) and (max-width:1023px){.grid.books{grid-template-columns:repeat(4,1fr)}.grid.books .card{grid-column:span 2}.grid.books .card:nth-child(5){grid-column:2/span 2}}
+  @media(min-width:1024px){.grid.books{grid-template-columns:repeat(6,1fr)}.grid.books .card{grid-column:span 2}.grid.books .card:nth-child(4){grid-column:2/span 2}}
   @media (max-width:680px){.page-head{padding:32px 22px 4px} main{padding:22px 22px 8px}}
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
   .card-img{display:block;line-height:0}
@@ -88,7 +90,7 @@
   "@type": "CollectionPage",
   "name": "Dot to Everywhere",
   "url": "https://realsparks.net/books.html",
-  "description": "Four interactive, narrated picture books for families by Matthew Haber, 138 stops in all.",
+  "description": "Five interactive, narrated picture books for families by Matthew Haber, 163 stops in all.",
   "author": {
     "@id": "https://realsparks.net/#matthew-haber"
   },
@@ -202,6 +204,33 @@
           },
           "genre": "Interactive picture book"
         }
+      },
+      {
+        "@type": "ListItem",
+        "position": 5,
+        "item": {
+          "@type": "Book",
+          "@id": "https://games.realsparks.net/books/dot-to-everywhere/go/about/#book",
+          "name": "Dot to Everywhere · Go",
+          "url": "https://games.realsparks.net/books/dot-to-everywhere/go/about/",
+          "description": "How many tricycles fit along a bus? Follow a little red car through 25 narrated stops, fly three jets and find the last car of a freight train. Free in your browser, no account.",
+          "image": "https://games.realsparks.net/books/dot-to-everywhere/go/media/share.webp",
+          "inLanguage": "en",
+          "isAccessibleForFree": true,
+          "author": {
+            "@id": "https://realsparks.net/#matthew-haber"
+          },
+          "isPartOf": {
+            "@type": "BookSeries",
+            "@id": "https://realsparks.net/books.html#dot-to-everywhere",
+            "name": "Dot to Everywhere"
+          },
+          "potentialAction": {
+            "@type": "ReadAction",
+            "target": "https://games.realsparks.net/books/dot-to-everywhere/go/"
+          },
+          "genre": "Interactive picture book"
+        }
       }
     ]
   },
@@ -219,7 +248,7 @@
       "@id": "https://realsparks.net/#real-sparks"
     },
     "inLanguage": "en",
-    "numberOfItems": 4
+    "numberOfItems": 5
   }
 }
 </script>
@@ -228,7 +257,7 @@
 <header class="rs-head"><div class="rs-head-in"><a class="rs-logo" href="https://realsparks.net/" aria-label="Real Sparks home"><img src="Real-Sparks-for-Dark-Pages.svg" alt="Real Sparks"></a><nav aria-label="Real Sparks"><a href="https://realsparks.net/work.html">Work</a><a href="https://games.realsparks.net/">Games</a><a href="https://realsparks.net/books.html" class="rs-cur" aria-current="page">Books</a><a href="https://realsparks.net/writing.html">Writing</a><a href="https://realsparks.net/about.html">About</a><a href="https://realsparks.net/contact.html" class="rs-cta">Start a project</a></nav></div></header>
 <div class="page-head">
   <h1 class="rs-h1">Dot to <span class="spark">Everywhere</span></h1>
-  <p>Four free interactive picture books by <a href="https://realsparks.net/about.html">Matthew Haber</a>, 138 stops in all. How many Moons fit across Earth? What’s hiding inside a phone? How many cats long is a T. rex? How many swimming pools deep is the ocean? Pick a book, tap Dot and see where your curiosity takes you. Every dot is a doorway.</p>
+  <p>Five free interactive picture books by <a href="https://realsparks.net/about.html">Matthew Haber</a>, 163 stops in all. How many Moons fit across Earth? What’s hiding inside a phone? How many cats long is a T. rex? How many swimming pools deep is the ocean? How many tricycles fit along a bus? Pick a book, tap Dot and see where your curiosity takes you. Every dot is a doorway.</p>
   <p style="margin-top:12px;font-size:1rem"><a href="https://games.realsparks.net/books/dot-to-everywhere/">Open the bookshelf</a></p>
 </div>
 <main>
@@ -278,6 +307,18 @@
       <div class="actions">
         <a class="play" href="https://games.realsparks.net/books/dot-to-everywhere/deep/" aria-label="Read Dot to Everywhere · Deep">Read</a>
         <a class="details" href="https://games.realsparks.net/books/dot-to-everywhere/deep/about/" aria-label="Dot to Everywhere · Deep details">Details</a>
+      </div>
+    </div>
+  </section>
+  <section class="card">
+    <a class="card-img" href="https://games.realsparks.net/books/dot-to-everywhere/go/" aria-label="Read Dot to Everywhere · Go"><img src="books-covers/2026-12-19/dot-go.webp" alt="Dot and a jet fly over a child riding a red tricycle by the sea." width="900" height="1350" loading="lazy"></a>
+    <div class="card-body">
+      <h2><a href="https://games.realsparks.net/books/dot-to-everywhere/go/about/">Dot to Everywhere · Go</a></h2>
+      <p class="label">Vehicles &amp; measurement · 25 stops</p>
+      <p class="invite">How many tricycles fit along a bus? Park a tricycle beside a school bus. Then take the bus to the runway and use it as a ruler.</p>
+      <div class="actions">
+        <a class="play" href="https://games.realsparks.net/books/dot-to-everywhere/go/" aria-label="Read Dot to Everywhere · Go">Read</a>
+        <a class="details" href="https://games.realsparks.net/books/dot-to-everywhere/go/about/" aria-label="Dot to Everywhere · Go details">Details</a>
       </div>
     </div>
   </section>

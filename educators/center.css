@@ -389,3 +389,10 @@ footer a:hover{color:white}
  .instruction{margin:7px 0 8px}
  .next-line{margin-top:7px}
 }
+
+/* Copy event text (audit item 2): quiet text button, same touch target as the links. */
+.copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin-top:2px}
+#copy-event{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;font-weight:850}
+#copy-status{font-size:.92rem;color:#364c55}
+#event-text{width:100%;margin-top:8px;padding:10px;font:500 .92rem/1.45 Nunito,sans-serif;color:var(--ink);background:var(--light);border:1px solid var(--line);border-radius:8px}
+@media print{.copy-row,#event-text{display:none!important}}

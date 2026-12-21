@@ -1,0 +1,36 @@
+name: unpack-upload
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".educators-unpack/trigger.txt"
+permissions:
+  contents: write
+concurrency: unpack-upload
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Decode and publish binaries to gh-pages and main
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          EXPECTED=$(tr -d ' \n\r' < .educators-unpack/trigger.txt)
+          cat .educators-unpack/chunk-*.b64 | base64 -d > /tmp/upload-pack.zip
+          echo "$EXPECTED  /tmp/upload-pack.zip" | sha256sum -c -
+          python3 -c "import zipfile,pathlib; z=zipfile.ZipFile('/tmp/upload-pack.zip'); [(_ for _ in ()).throw(AssertionError(n)) for n in z.namelist() if pathlib.PurePosixPath(n).is_absolute() or '..' in pathlib.PurePosixPath(n).parts or '.github' in pathlib.PurePosixPath(n).parts]; print(len(z.namelist()),'files')"
+          for BR in gh-pages main; do
+            git fetch origin "$BR"
+            git checkout -B "$BR" "origin/$BR"
+            python3 -c "import zipfile; zipfile.ZipFile('/tmp/upload-pack.zip').extractall('.')"
+            rm -rf .educators-unpack
+            git add -A
+            if git diff --cached --quiet; then echo "$BR nothing"; continue; fi
+            git commit -m "Dot educators: binaries (Actions unpack)"
+            git pull --rebase origin "$BR"
+            git push origin "HEAD:$BR"
+          done

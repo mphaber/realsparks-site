@@ -12,7 +12,10 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-  gtag('config', 'G-RL8Z9BF8D0');
+  gtag('config', 'G-RL8Z9BF8D0', {
+    allow_google_signals: false,
+    allow_ad_personalization_signals: false
+  });
 </script>
 <meta property="og:title" content="Dot to Everywhere | Free books and activities for teachers, librarians and homeschool families">
 <meta property="og:description" content="How many cats long is a T. rex? Share a free interactive picture book, project a question or print an activity. Created by Matthew Haber at Real Sparks.">
@@ -247,7 +250,7 @@
     <li><a href="resources/library/01-facilitator-guide.pdf" download>Facilitator guide <span>PDF · 4 pages ↓</span></a><p><b>Adults only.</b> Includes the answer. Read before setup and keep page 1 handy. No cutting.</p></li>
     <li><a href="resources/library/02-printables.pdf" download>Floor cats &amp; picture cards <span>PDF · 10 pages ↓</span></a><p>Print ten copies of page 6 (outline) or page 5 (color), plus pages 7–8 once. That’s 12 sheets. Cut the strips and cards. Page 9 goes home.</p></li>
     <li><a href="resources/library/03-promotional-flyer.pdf" download>Event flyer <span>PDF · 2 pages ↓</span></a><p>Choose page 1 for color or page 2 for low ink. Fill in the event details. No cutting.</p></li>
-    <li><a href="resources/library/Life-event-copy.txt" download>Event listings &amp; flyer descriptions <span>Text file ↓</span></a><p>Copy into your calendar, website or newsletter. Add your library, room, date and time.</p></li>
+    <li><a href="resources/library/Life-event-copy.txt" download>Event listings &amp; flyer descriptions <span>Text file ↓</span></a><p>Copy into your calendar, website or newsletter. Add your library, room, date and time.</p><p class="copy-row"><button hidden type="button" id="copy-event">Copy event text</button> <span id="copy-status" role="status" aria-live="polite"></span></p><textarea hidden id="event-text" readonly rows="8" aria-label="Event listings and flyer descriptions, ready to copy"></textarea></li>
    </ul>
   </div>
  </div>
@@ -268,7 +271,7 @@
    <h3>Reading and copying</h3>
    <p>You may read the books aloud, project them, and print as many of these activities as you need. You may use the book covers and Dot on flyers for free programs, and post these PDFs unchanged on a school or library site. Printed copies are yours to keep. Please keep the credit. Do not sell the books or activities, or claim them as your own.</p>
    <h3>Privacy &amp; corrections</h3>
-   <p>No account is needed to open a book or get a PDF. On this page for grown-ups, we count visits and downloads in aggregate with Google Analytics, so we can tell which resources people use. The books themselves have no tracking and no accounts.</p>
+   <p>No account is needed to open a book or get a PDF. The books themselves, the bookshelf and the sources pages have no analytics, no ads, no accounts and no cookies. A book can remember your place and your sound settings in your own browser, and that never leaves the device. Pages written for grown-ups are different: this page and each book's About page use Google Analytics to count visits, and this page also counts PDF downloads. That sets cookies and sends Google a random visitor ID, the page or file, and basic browser details. We never send a name, and no book asks a child for anything.</p>
    <p>Corrections and feedback are welcome at <a href="mailto:dot@realsparks.net">dot@realsparks.net</a>. Please note the book, file and page, and leave out children’s names, photos and personal details.</p>
   </div>
  </div>

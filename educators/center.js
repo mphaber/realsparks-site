@@ -5,11 +5,43 @@
  const $ = id => document.getElementById(id);
  const $$ = selector => [...document.querySelectorAll(selector)];
  const menu = $('menukey'), nav = $('primary');
- // Aggregate download counting on this adult page only: file name, nothing about the reader.
+ // Download counting on this adult page only: the parameters are the file name and URL; Google Analytics adds its own visitor and session fields.
  document.addEventListener('click',e=>{
    const a=e.target.closest('a[download]'); if(!a || typeof gtag!=='function') return;
    gtag('event','file_download',{file_name:a.getAttribute('href').split('/').pop(),link_url:a.href});
  });
+ // Copy option for the event text: the download link above stays an ordinary link.
+ // Fetch the same file the link points at, so the two can never drift apart.
+ const copyBtn=$('copy-event');
+ if(copyBtn && window.fetch){
+   copyBtn.hidden=false;
+   let eventText=null;
+   // Load the small text file up front: Safari only allows clipboard writes
+   // straight from the tap, so the click should not have to wait on a fetch.
+   const loading=fetch(copyBtn.closest('li').querySelector('a[download]').href)
+     .then(r=>{if(!r.ok) throw new Error(r.status); return r.text()})
+     .then(t=>eventText=t).catch(()=>null);
+   copyBtn.addEventListener('click',async()=>{
+     const status=$('copy-status'), box=$('event-text');
+     const showBox=()=>{box.value=eventText;box.hidden=false;box.focus();box.select();
+       status.textContent='Copying is blocked here. The text is selected below, ready to copy by hand.';};
+     try{
+       if(eventText===null) await loading;
+       if(eventText===null) throw new Error('event text did not load');
+       if(navigator.clipboard && window.isSecureContext){
+         await navigator.clipboard.writeText(eventText);
+       }else{
+         box.value=eventText;box.hidden=false;box.select();
+         if(!document.execCommand('copy')) return showBox();
+         box.hidden=true;copyBtn.focus();
+       }
+       status.textContent='Copied. Paste it wherever your event goes.';
+     }catch{
+       if(eventText) showBox();
+       else status.textContent='That did not load. Use the text file download above.';
+     }
+   });
+ }
  const narrow = matchMedia('(max-width:980px)');
  function toggleMenu(show){
    nav.hidden = narrow.matches && !show;
